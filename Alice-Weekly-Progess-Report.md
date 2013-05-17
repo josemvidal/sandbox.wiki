@@ -1,8 +1,16 @@
-# April 25, 2013
+# Feb 21, 2013
+
+Installed the Android development environment for eclipse.
+
+Build a 'hello world' app for Android and ran it on my Nexus 4. It works!
+
+# Feb 14, 2013
 
 I did something.
 
-Here is an image:
+Here is an image, to show that we can add images to these wiki pages if needed.
+
+To add the image file to the wiki you will first need to clone the git repo that holds all the wiki pages. Instructions on how to do this are on the 'Git Access' tab right above this page.
 
 ![me](https://raw.github.com/wiki/josemvidal/sandbox/images/formal-me-small.jpg)
 
