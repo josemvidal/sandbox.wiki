@@ -1,14 +1,14 @@
-## Feb 28, 2013
+### Feb 28, 2017
 
 Nothing.
 
-## Feb 21, 2013
+### Feb 21, 2017
 
 Installed the Android development environment for eclipse.
 
 Build a 'hello world' app for Android and ran it on my Nexus 4. It works!
 
-## Feb 14, 2013
+### Feb 14, 2017
 
 I did something.
 
@@ -18,6 +18,6 @@ To add the image file to the wiki you will first need to clone the git repo that
 
 ![me](https://raw.github.com/wiki/josemvidal/sandbox/images/formal-me-small.jpg)
 
-## Feb 7, 2013
+### Feb 7, 2017
 
 I saw something
