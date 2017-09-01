@@ -14,7 +14,7 @@ I did something.
 
 Here is an image, to show that we can add images to these wiki pages if needed.
 
-To add the image file to the wiki you will first need to clone the git repo that holds all the wiki pages. Instructions on how to do this are on the 'Git Access' tab right above this page.
+To add the image file to the wiki you will first need to clone the git repo that holds all the wiki pages. The URL is on the right-hand-side of this page.
 
 ![me](https://raw.github.com/wiki/josemvidal/sandbox/images/formal-me-small.jpg)
 
